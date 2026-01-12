@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Direct Mini App</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <style>
+        body { background-color: #0f161e; color: #ffffff; font-family: sans-serif; margin: 0; padding: 15px; }
+        .header { display: flex; align-items: center; gap: 10px; font-weight: bold; font-size: 18px; margin-bottom: 30px; }
+        .logo-small { width: 24px; height: 24px; }
+        .target-title { text-align: center; font-size: 22px; margin-bottom: 5px; }
+        .status-badge { background: #1c2b21; color: #44cf7c; padding: 2px 8px; border-radius: 4px; font-size: 12px; margin: 0 auto 20px auto; display: table; }
+        .data-card { background: #18222d; border-radius: 12px; padding: 15px; margin-bottom: 15px; }
+        .row { display: flex; justify-content: space-between; margin-bottom: 10px; font-size: 14px; }
+        .label { color: #8a9199; }
+        .value { color: #ffffff; }
+        .blue-text { color: #40a7e3; }
+        .btn-blue { background: #0088cc; color: white; border: none; width: 100%; padding: 15px; border-radius: 10px; font-weight: bold; font-size: 16px; margin: 20px 0; }
+        .footer-info { text-align: center; color: #8a9199; font-size: 12px; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <svg class="logo-small" viewBox="0 0 100 100" fill="white"><path d="M50 15L15 35V45L50 90L85 45V35L50 15Z"/></svg>
+        FRAGMENT
+    </div>
+
+    <div class="target-title">rhmtt4.t.me</div>
+    <div class="status-badge">Deal In Progress</div>
+
+    <div class="data-card">
+        <div class="row">
+            <div><span class="label">Deal Price</span><br><b>3100 TON</b> <small>≈ $5359.02</small></div>
+            <div style="text-align:right"><span class="label">Commission</span><br><b>155 TON</b> <small>≈ $267.95</small></div>
+        </div>
+    </div>
+
+    <div class="data-card">
+        <div class="row"><span class="label">Telegram Username</span><span class="blue-text">@rhmtt4</span></div>
+        <div class="row"><span class="label">Web Address</span><span class="blue-text">t.me/rhmtt4</span></div>
+        <div class="row"><span class="label">TON Web 3.0 Address</span><span class="blue-text">rhmtt4.t.me</span></div>
+    </div>
+
+    <button class="btn-blue" onclick="Telegram.WebApp.close()">Start Exchange</button>
+
+    <div class="footer-info">
+        Verified Merchant ID: #82744978<br>
+        Escrow Provider: Fragment Escrow V2.0
+    </div>
+
+    <script>
+        const webapp = window.Telegram.WebApp;
+        webapp.ready();
+        webapp.expand();
+    </script>
+</body>
+</html>
