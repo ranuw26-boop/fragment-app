@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Direct Mini App</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <style>
+        body { background-color: #0f161e; color: #ffffff; font-family: sans-serif; margin: 0; padding: 15px; }
+        .header { display: flex; align-items: center; gap: 10px; font-weight: bold; font-size: 18px; margin-bottom: 30px; }
+        .logo-small { width: 24px; height: 24px; }
+        .target-title { text-align: center; font-size: 22px; margin-bottom: 5px; }
+        .status-badge { background: #1c2b21; color: #44cf7c; padding: 2px 8px; border-radius: 4px; font-size: 12px; margin: 0 auto 20px auto; display: table; }
+        .btn-blue { background: #0088cc; color: white; border: none; width: 100%; padding: 15px; border-radius: 10px; font-weight: bold; font-size: 16px; margin: 20px 0; }
+    </style>
+</head>
+<body>
+    <div class="header">FRAGMENT</div>
+    <div class="target-title">rhmtt4.t.me</div>
+    <div class="status-badge">Deal In Progress</div>
+    <button class="btn-blue" onclick="Telegram.WebApp.close()">Start Exchange</button>
+    <script>
+        const webapp = window.Telegram.WebApp;
+        webapp.ready();
+        webapp.expand();
+    </script>
+</body>
+</html>
